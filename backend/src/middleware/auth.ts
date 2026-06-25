@@ -1,4 +1,5 @@
 import { Request, Response, NextFunction } from 'express';
+
 import jwt from 'jsonwebtoken';
 
 export interface AuthRequest extends Request {
@@ -24,4 +25,5 @@ export const authorizeRole = (roles: string[]) => {
     }
     next();
   };
+  
 };
